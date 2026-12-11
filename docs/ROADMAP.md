@@ -24,6 +24,7 @@ Last updated: 2026-12-11.
 - [x] Tools: `connection_status`, `my_profile`, `list_records`, `list_observations`,
       `get_record`, `read_document`
 - [x] CLI: `login`, `status`, `logout`, `serve`
+- [x] Published to GitHub at `dcode/elation-patient-mcp` (public)
 
 ## Confirm against the real thing
 
@@ -55,7 +56,7 @@ Rough order. Each item is one pull request or one focused commit.
 3. Extract text from PDF documents (pypdf), since scanned letters and outside records are
    often PDFs.
 4. Revoke the token on `logout` when the server publishes a revocation endpoint.
-5. Push the repository to GitHub and turn on CI.
+5. Check that the first CI run on GitHub passes on Linux and macOS.
 
 ## Later
 
