@@ -1,5 +1,9 @@
 # elation-patient-mcp
 
+> [!NOTE]
+> This implementation is not tested against production services yet. It was written against
+> documentation and I'm awaiting a client ID before I can use this myself.
+
 Read-only MCP server for your own patient record at an Elation Health practice. It signs in
 as you, the patient, through Elation's certified FHIR API (SMART on FHIR standalone patient
 launch with PKCE), so an agent can answer questions about your own problems, medications,
